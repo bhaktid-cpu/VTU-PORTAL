@@ -1,0 +1,1 @@
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.addEventListener('pointermove',e=>{const s=document.documentElement.style;s.setProperty('--x',e.clientX+'px');s.setProperty('--y',e.clientY+'px');s.setProperty('--dx',(e.clientX/innerWidth-.5)*35+'px');s.setProperty('--dy',(e.clientY/innerHeight-.5)*35+'px')},{passive:true})}
